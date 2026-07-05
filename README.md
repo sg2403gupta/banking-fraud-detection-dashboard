@@ -186,28 +186,28 @@ Interactive slicers:
 ## 📸 Dashboard Preview
 
 ### Executive Summary
+<img width="1442" height="831" alt="Customer Behaviour" src="https://github.com/user-attachments/assets/e8fbe17e-7ae7-4ad9-8b97-89a058fedec7" />
 
-*(Add Screenshot Here)*
 
 ### Fraud Analysis
+<img width="1438" height="822" alt="Fraud Analysis" src="https://github.com/user-attachments/assets/7b7b0ecc-7d27-4125-9a20-4dfe6515b999" />
 
-*(Add Screenshot Here)*
 
 ### Customer Behavior
+<img width="1442" height="831" alt="Customer Behaviour" src="https://github.com/user-attachments/assets/913ac26d-5382-4feb-8f4c-370d122bf182" />
 
-[!image alt](https://github.com/sg2403gupta/banking-fraud-detection-dashboard/blob/9ad214d353fcb9df6525c1d07891937d647bd9a6/Screenshots/Customer%20Behaviour.png)
 
 ### Risk Analytics
+<img width="1445" height="825" alt="Risk Analysis" src="https://github.com/user-attachments/assets/79831a1d-b4e5-4032-acd8-2c7e4f87dc0c" />
 
-*(Add Screenshot Here)*
 
 ### Operational Performance
+<img width="1446" height="827" alt="Operational Dashboard" src="https://github.com/user-attachments/assets/36e6323d-6ec7-4891-9d82-81274808f11b" />
 
-*(Add Screenshot Here)*
 
 ### Transaction Report
+<img width="1445" height="826" alt="Transaction Report" src="https://github.com/user-attachments/assets/f53623c5-fe99-4fd0-8fa0-7d76f77452da" />
 
-*(Add Screenshot Here)*
 
 ---
 
