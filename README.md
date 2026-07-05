@@ -195,7 +195,7 @@ Interactive slicers:
 
 ### Customer Behavior
 
-*(Add Screenshot Here)*
+[!image alt](https://github.com/sg2403gupta/banking-fraud-detection-dashboard/blob/9ad214d353fcb9df6525c1d07891937d647bd9a6/Screenshots/Customer%20Behaviour.png)
 
 ### Risk Analytics
 
